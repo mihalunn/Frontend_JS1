@@ -111,3 +111,5 @@ user = {
 }
 console.log(user);
 // изменил переменную, получилось.
+
+console.log ('test');
